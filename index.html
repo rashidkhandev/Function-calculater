@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Function Calculator — JavaScript</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Function Calculator</h1>
+    <p class="sub">Modular arithmetic functions in JavaScript</p>
+    <div class="inputs">
+      <input id="numA" type="number" step="any" placeholder="First number" value="12" />
+      <select id="op" aria-label="Operation">
+        <option value="add">+</option>
+        <option value="subtract">-</option>
+        <option value="multiply">*</option>
+        <option value="divide">/</option>
+        <option value="modulo">%</option>
+        <option value="power">^</option>
+      </select>
+      <input id="numB" type="number" step="any" placeholder="Second number" value="4" />
+    </div>
+    <button id="calcBtn">Calculate</button>
+    <div id="result" class="result">Result: 16</div>
+    <ul id="history" class="history"></ul>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
